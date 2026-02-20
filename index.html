@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nintendo Landing</title>
+  <link rel="stylesheet" href="dist/output.css">
+</head>
+<body class="bg-gray-950 text-white">
+
+  <!-- NAVBAR -->
+  <header class="bg-red-600 shadow-lg">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold tracking-widest">NINTENDO</h1>
+      <nav class="space-x-6 hidden md:block">
+        <a href="#juegos" class="hover:text-gray-200">Juegos</a>
+        <a href="#videos" class="hover:text-gray-200">Videos</a>
+        <a href="#contacto" class="hover:text-gray-200">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="bg-gradient-to-r from-red-600 to-red-800 py-20 text-center">
+    <h2 class="text-4xl md:text-6xl font-extrabold mb-6">
+      Bienvenido al Mundo de Nintendo
+    </h2>
+    <p class="text-lg md:text-xl mb-8">
+      Descubre aventuras épicas, mundos mágicos y personajes icónicos.
+    </p>
+    <button class="bg-white text-red-600 px-8 py-3 rounded-full font-bold hover:bg-gray-200 transition">
+      Explorar Juegos
+    </button>
+  </section>
+
+  <!-- JUEGOS -->
+  <section id="juegos" class="py-16 container mx-auto px-6">
+    <h3 class="text-3xl font-bold mb-10 text-center">Juegos Destacados</h3>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <!-- Zelda -->
+      <div class="bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition">
+        <img src="https://images.nintendolife.com/1f45e3d8c7f64/zelda-tears-of-the-kingdom.large.jpg" alt="Zelda">
+        <div class="p-6">
+          <h4 class="text-xl font-bold mb-2">The Legend of Zelda</h4>
+          <p>Aventura épica en un mundo abierto lleno de misterios.</p>
+        </div>
+      </div>
+
+      <!-- Mario -->
+      <div class="bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition">
+        <img src="https://assets.nintendo.com/image/upload/q_auto/f_auto/ncom/en_US/games/switch/s/super-mario-bros-wonder-switch/hero" alt="Mario">
+        <div class="p-6">
+          <h4 class="text-xl font-bold mb-2">Super Mario Bros</h4>
+          <p>El fontanero más famoso regresa con nuevas aventuras.</p>
+        </div>
+      </div>
+
+      <!-- Pokémon -->
+      <div class="bg-gray-900 rounded-xl overflow-hidden shadow-lg hover:scale-105 transition">
+        <img src="https://assets.pokemon.com/assets/cms2/img/video-games/_tiles/pokemon-scarlet-violet/home-tile.jpg" alt="Pokemon">
+        <div class="p-6">
+          <h4 class="text-xl font-bold mb-2">Pokémon</h4>
+          <p>Captura, entrena y conviértete en el mejor entrenador.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section id="videos" class="bg-gray-900 py-16">
+    <div class="container mx-auto px-6">
+      <h3 class="text-3xl font-bold mb-10 text-center">Trailers Oficiales</h3>
+
+      <div class="grid md:grid-cols-2 gap-8">
+
+        <div class="aspect-video">
+          <iframe class="w-full h-full rounded-xl"
+            src="https://www.youtube.com/embed/uHGShqcAHlQ"
+            title="Zelda Trailer"
+            frameborder="0"
+            allowfullscreen>
+          </iframe>
+        </div>
+
+        <div class="aspect-video">
+          <iframe class="w-full h-full rounded-xl"
+            src="https://www.youtube.com/embed/JStAYvbeSHc"
+            title="Mario Trailer"
+            frameborder="0"
+            allowfullscreen>
+          </iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contacto" class="bg-red-600 py-6 text-center">
+    <p>© 2026 Nintendo - Landing Page Demo</p>
+  </footer>
+
+</body>
+</html>
